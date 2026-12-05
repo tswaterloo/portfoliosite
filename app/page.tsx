@@ -27,14 +27,16 @@ const work: Entry[] = [
 
 const projects: Entry[] = [
   {
-    name: "Prediction-market arbitrage",
-    dates: "oct ’26 – now",
-    text: "Developing a system that prices every sports and event market across 10+ sportsbooks, Kalshi and Polymarket against one vig-free fair value and trades the mispricings automatically",
+    name: "Polysurface",
+    role: "BTC prediction markets & options",
+    dates: "nov ’26",
+    text: "Wrote a cross-venue BTC pricer that values Kalshi and Polymarket contracts off Deribit options and flags executable arbitrage",
   },
   {
-    name: "Limit order book & market making",
-    dates: "jan ’26 – now",
-    text: "Wrote a full electronic exchange in C++ that matches 100k+ orders a second with O(1) cancels, along with a market maker that cut max drawdown 35% in volatile regimes, a pairs stat arb and a next-tick model",
+    name: "Nodex",
+    role: "NYISO power trading",
+    dates: "nov ’26",
+    text: "Priced New York transmission rights and replayed their settlements across nine summers of hourly power prices and auctions",
   },
 ]
 
